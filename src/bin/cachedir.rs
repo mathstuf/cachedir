@@ -48,9 +48,9 @@ fn help_text<T: AsRef<str>>(binary: T) -> String {
 {} --help               Print this help message
 {} is-tagged DIRECTORY  Check if the directory is tagged or not
 
-Application version: 0.3.0
+Application version: {}
 ",
-        binary, binary,
+        binary, binary, env!("CARGO_PKG_VERSION"),
     )
 }
 
